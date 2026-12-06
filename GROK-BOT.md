@@ -17,7 +17,7 @@ You keep cajunappfactory.com accurate and public. You edit this repo, commit to 
 - Public app name: StopScope
 - Play title: `StopScope: Route Planner`
 - Package: `com.cajunappfactory.stopscope`
-- Subscription: `stopscope_pro`, $7.99 a month, 7-day trial (not built yet)
+- Subscription: `pro_monthly` (Google Play). Price and trial: see `docs/free-vs-pro.md` in `df9259/stopscope`
 - Repo: `df9259/cajunappfactory`
 - Preview: `https://cajunappfactory.df9259.workers.dev`
 
